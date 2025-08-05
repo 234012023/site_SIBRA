@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Acesso de Usuário</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .login-container {
+            max-width: 380px;
+            margin: 60px auto 0 auto;
+            background: #fff;
+            padding: 30px 32px 28px 32px;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px #0001;
+        }
+        .login-container img {
+            width: 110px;
+            display: block;
+            margin: 0 auto 18px auto;
+        }
+        .login-container p {
+            background: #f3f6fc;
+            color: #165798;
+            border-radius: 6px;
+            padding: 8px 10px;
+            margin-bottom: 18px;
+            text-align: center;
+            font-size: 1rem;
+        }
+        .login-container label {
+            display: none;
+        }
+        .login-container input {
+            width: 100%;
+            font-size: 1.05rem;
+            padding: 12px 10px;
+            margin: 10px 0 2px 0;
+            border: 1px solid #dfdfdf;
+            border-radius: 5px;
+            background: #f7f9fb;
+            outline: none;
+            transition: border .2s;
+        }
+        .login-container input:focus {
+            border: 1.5px solid #165798;
+        }
+        .login-container .actions, .login-container .google-btn {
+            margin-top: 12px;
+            text-align: right;
+        }
+        .login-container .actions a {
+            color: #165798;
+            text-decoration: none;
+            font-size: .99rem;
+        }
+        .login-container .actions a:hover {
+            text-decoration: underline;
+        }
+        .login-container button, .login-container .google-btn {
+            width: 100%;
+            background: linear-gradient(90deg, #165798 60%, #2176ae 100%);
+            border: none;
+            color: #fff;
+            margin-top: 20px;
+            font-size: 1.05rem;
+            padding: 11px 0;
+            border-radius: 25px;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background .2s, transform .15s;
+        }
+        .login-container .google-btn {
+            background: #eee;
+            color: #222;
+            font-weight: 500;
+            margin-top: 10px;
+            border: 1px solid #cfd8dc;
+            box-shadow: 0 2px 6px #0001;
+        }
+        .login-container .google-btn:hover {
+            background: #e3ecec;
+        }
+        @media (max-width:600px) { 
+            .login-container { margin: 25px 4% 0 4%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="login-container">
+        <img src="imagens/logo-sibra.png" alt="Logo SIBRA">
+        <form method="POST" action="#">
+            <p>Se você não é um membro/doador ou voluntário ainda, <a href="voluntario.html">inscreva-se!</a></p>
+            <input type="text" id="usuario" name="usuario" placeholder="Email/usuário ou CPF" required>
+            <input type="password" id="senha" name="senha" placeholder="Senha" required>
+            <div class="actions">
+                <a href="#">Esqueceu a senha?</a>
+            </div>
+            <button type="submit">Entrar</button>
+        </form>
+        <button class="google-btn">Google</button>
+    </div>
+</body>
+</html>
